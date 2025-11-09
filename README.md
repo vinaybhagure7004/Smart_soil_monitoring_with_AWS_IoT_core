@@ -1,0 +1,1 @@
+# Smart_soil_monitoring_with_AWS_IoT_core
